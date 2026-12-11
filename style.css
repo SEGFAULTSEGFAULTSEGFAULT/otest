@@ -1,0 +1,26 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  box-sizing: border-box;
+  max-width: 44rem;
+  padding: clamp(1.25rem, 5vw, 3rem);
+  margin-inline: auto;
+}
+
+h1,
+h2 {
+  line-height: 1.2;
+}
+
+h2 {
+  margin-top: 1.75rem;
+  font-size: 1.125rem;
+}
+
+.date {
+  font-size: 0.9rem;
+}
